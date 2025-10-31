@@ -1,22 +1,41 @@
 {
-	"name": "node-express-starter",
-	"version": "1.0.0",
-	"description": "A Node.js Express starter template with basic setup configuration.",
-	"main": "index.js",
-	"author": "vimode",
-	"license": "MIT",
-	"type": "module",
-	"scripts": {
-		"dev": "nodemon src/index.js",
-		"start": "node src/index.js"
-	},
-	"dependencies": {
-		"cors": "^2.8.5",
-		"dotenv": "^16.4.7",
-		"express": "^4.21.2",
-		"morgan": "^1.10.0"
-	},
-	"devDependencies": {
-		"nodemon": "^3.1.9"
-	}
+  "name": "stitchway-backend",
+  "version": "1.0.0",
+  "description": "Stitchway Backend API - Candidate Login & Search for Sewing & Upholstery",
+  "main": "src/index.js",
+  "author": "ryanecho98-spec",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "stitchway",
+    "candidates",
+    "sewing",
+    "upholstery",
+    "api",
+    "express",
+    "supabase",
+    "jwt",
+    "authentication"
+  ],
+  "dependencies": {
+    "@supabase/supabase-js": "^2.48.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
 }
